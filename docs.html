@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>توثيق · حاسبة تجميع الأحمال وتوليفاتها — Eng Amer Karim</title>
+<meta name="description" content="صفحة التوثيق الكاملة لحاسبة تجميع الأحمال: الحمل الميت والحي والرياح، الحمل الخدمي، توليفات التصميم، الحمل الأقصى، والحمل على المتر الطولي — الرموز والوحدات والمعادلات والمصادر وحدود الاستخدام ومثال محلول — Eng Amer Karim">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Ahmal/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1220;--card:#101b2d;--line:#1e2f47;--ink:#e9f0fb;--mut:#96a7c2;--gold:#ffd08a;--mint:#8ff0b8;--blue:#9fc7ff}
+body{margin:0;background:radial-gradient(1000px 520px at 85% -10%,#132340 0%,var(--bg) 60%);color:var(--ink);
+ font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.85}
+.wrap{max-width:940px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(9,16,29,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+.hd{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{font-weight:800}
+.back{margin-inline-start:auto;color:#cfe0ff;text-decoration:none;background:#16233a;border:1px solid var(--line);
+ border-radius:999px;padding:6px 13px;font-size:.88rem}
+.back:hover{border-color:#33507d}
+h1{font-size:1.9rem;line-height:1.4;margin:26px 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+h2{font-size:1.22rem;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:18px 0 4px;color:#cfe0ff}
+p{color:#c8d6ea}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+ul,ol{color:#c8d6ea;padding-inline-start:22px}
+li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid #1a2942;vertical-align:top}
+th{background:#0d1930;color:#b9c9e4;font-size:.84rem}
+tr:last-child td{border-bottom:none}
+code{background:#0b1626;border:1px solid #1d2f49;border-radius:6px;padding:1px 6px;font-size:.9em;color:#cfe6ff;direction:ltr;unicode-bidi:isolate}
+.eq{background:#0b1626;border:1px solid #1d2f49;border-inline-start:3px solid var(--blue);border-radius:10px;
+ padding:9px 12px;margin:8px 0;direction:ltr;text-align:left;font-family:"Consolas","Courier New",monospace;
+ font-size:.92rem;color:#d8ecff;overflow-x:auto}
+.eq b{color:var(--gold)}
+.note{background:#0b1a2c;border:1px solid #1e3350;border-inline-start:3px solid var(--mint);border-radius:10px;padding:11px 14px;color:#c8d8ef;font-size:.92rem}
+.warn{background:#241a0d;border-color:#5a3f1c;border-inline-start-color:#ffb86b;color:#ffd9a8}
+.num{direction:ltr;display:inline-block}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 34px;color:var(--mut);font-size:.88rem}
+footer a{color:#a9c4ea;text-decoration:none;margin-inline-end:12px}
+footer a:hover{color:#e8f0ff}
+@media(max-width:600px){h1{font-size:1.45rem}.eq{font-size:.84rem}}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="wrap hd">
+    <div class="brand">Eng Amer Karim</div>
+    <a class="back" href="index.html">← رجوع للحاسبة</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>توثيق — حاسبة تجميع الأحمال وتوليفاتها</h1>
+  <p class="sub">كل رقم في الحاسبة مكتوب هنا بمعادلته ورمز كل متغير ووحدته، مع حدود الاستخدام ومثال محلول بالأرقام. الصفحة دي مرجع الحساب نفسه، مش شرح تسويقي.</p>
+
+  <h2>الفكرة في سطرين</h2>
+  <p>الحمل الميت بيتجمع من وزن البلاطة الخرسانية + التشطيب + الحوائط، والحمل الحي والرياح بتدخل بقيمها. بعد كده بنكوّن توليفات التصميم القياسية، وناخد أعلاها كحمل تصميمي، ونحوّله لحمل على المتر الطولي بضربه في عرض التأثير (المسافة بين الكمرات).</p>
+
+  <h2>١. الرموز والوحدات</h2>
+  <div class="card">
+  <table>
+    <thead><tr><th>الرمز</th><th>المعنى</th><th>الوحدة</th></tr></thead>
+    <tbody>
+      <tr><td><code>t</code></td><td>سُمك البلاطة</td><td>مم <span class="num">(mm)</span></td></tr>
+      <tr><td><code>&#947;<sub>c</sub></code></td><td>الوزن النوعي للخرسانة المسلحة = <span class="num">25</span></td><td>ك.ن/م³ <span class="num">(kN/m³)</span></td></tr>
+      <tr><td><code>g<sub>slab</sub></code></td><td>وزن البلاطة لكل متر مربع</td><td>ك.ن/م² <span class="num">(kN/m²)</span></td></tr>
+      <tr><td><code>g<sub>fin</sub></code></td><td>حمل التشطيب (بلاط + مونة + عزل)</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>g<sub>wall</sub></code></td><td>حمل الحوائط موزّع على مساحة البلاطة</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>D</code></td><td>الحمل الميت الكلي</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>L</code></td><td>الحمل الحي (حسب الاستخدام)</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>W</code></td><td>حمل الرياح (رأسي على السطح)</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>S</code></td><td>الحمل الخدمي (غير مضروب في معاملات)</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>q<sub>u</sub></code></td><td>الحمل التصميمي الأقصى (حاكم التوليفات)</td><td>ك.ن/م²</td></tr>
+      <tr><td><code>w<sub>t</sub></code></td><td>عرض التأثير (المسافة بين الكمرات)</td><td>م <span class="num">(m)</span></td></tr>
+      <tr><td><code>q<sub>line</sub></code></td><td>الحمل على المتر الطولي</td><td>ك.ن/م <span class="num">(kN/m)</span></td></tr>
+      <tr><td><code>r<sub>L</sub></code></td><td>نسبة الحمل الحي من الحمل الخدمي</td><td>٪</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>٢. المعادلات خطوة بخطوة</h2>
+
+  <h3>الخطوة ١ — الحمل الميت</h3>
+  <div class="eq">g_slab = (t / 1000) × &#947;c = (t / 1000) × 25</div>
+  <div class="eq">D = g_slab + g_fin + g_wall</div>
+  <p>السُمك بالمتر × ٢٥ ك.ن/م³. التشطيب والحوائط داخلين كأحمال مساحية (ك.ن/م²) جاهزة، والحوائط موزّعة على مساحة البلاطة — تقريب شائع في الحصر المبدئي.</p>
+
+  <h3>الخطوة ٢ — الحمل الخدمي</h3>
+  <div class="eq">S = D + L</div>
+  <div class="eq">r_L = L / S × 100</div>
+  <p>الحمل الخدمي مش للتصميم، هو للتحقق من الترخيم والتشقق. نسبة الحمل الحي بتوريك قد إيه الحمل متغيّر.</p>
+
+  <h3>الخطوة ٣ — توليفات التصميم</h3>
+  <div class="eq">C1 = 1.4 D</div>
+  <div class="eq">C2 = 1.2 D + 1.6 L</div>
+  <div class="eq">C3 = 1.2 D + 1.0 L + 1.6 W</div>
+  <div class="eq">C4 = 0.9 D + 1.6 W</div>
+  <div class="eq">C5 = 0.9 D &#8722; 1.6 W</div>
+  <div class="eq">q_u = max(C1, C2, C3, C4, C5)</div>
+  <p>التوليفة اللي بتطلع أعلى قيمة هي «الحاكمة» وبتظهر في الكارت والجدول. توليفة ٠٫٩D − ١٫٦W بتتحسب عشان الرفع: لو طلعت سالبة يبقى الرياح بترفع السقف ولازم تثبيت.</p>
+
+  <h3>الخطوة ٤ — الحمل على المتر الطولي</h3>
+  <div class="eq">q_line = q_u × w_t</div>
+  <p>عرض التأثير هو المسافة بين الكمرات: كل كمرة بتشيل الحمل اللي بينها وبين اللي جنبها. لو الكمرات كل <span class="num">1 m</span> يبقى الحمل على الكمرة = الحمل المساحي × <span class="num">1</span>.</p>
+
+  <h2>٣. مثال محلول بالأرقام</h2>
+  <div class="card">
+    <p>بلاطة سكنية <span class="num">t = 150 mm</span> · تشطيب <span class="num">1.5 kN/m²</span> · حوائط <span class="num">1.2 kN/m²</span> · حي <span class="num">2.0 kN/m²</span> · رياح <span class="num">0.5 kN/m²</span> · عرض تأثير <span class="num">1.0 m</span>:</p>
+    <ul>
+      <li><span class="num">g_slab = 0.15 × 25 = 3.75 kN/m²</span></li>
+      <li><span class="num">D = 3.75 + 1.5 + 1.2 = 6.45 kN/m²</span> · <span class="num">S = 6.45 + 2.0 = 8.45 kN/m²</span></li>
+      <li><span class="num">C1 = 1.4 × 6.45 = 9.03</span> · <span class="num">C2 = 1.2 × 6.45 + 1.6 × 2.0 = 7.74 + 3.20 = 10.94</span></li>
+      <li><span class="num">C3 = 7.74 + 2.00 + 0.80 = 10.54</span> · <span class="num">C4 = 5.805 + 0.80 = 6.61</span> · <span class="num">C5 = 5.805 − 0.80 = 5.01</span></li>
+      <li>الحاكم <span class="num">C2 = 10.94 kN/m²</span> → <span class="num">q_line = 10.94 × 1.0 = 10.94 kN/m</span></li>
+      <li>نسبة الحمل الحي <span class="num">2.0 ÷ 8.45 = 23.7 %</span> · التوليفة ٥ موجبة (<span class="num">+5.01</span>) يعني مفيش خطر رفع</li>
+    </ul>
+  </div>
+
+  <h2>٤. المصادر</h2>
+  <div class="card">
+    <ul>
+      <li><b>وزن الخرسانة المسلحة <span class="num">25 kN/m³</span>:</b> قيمة شائعة في مراجع الخرسانة (٢٤–٢٥ ك.ن/م³ حسب نسبة التسليح) — الحاسبة بتاخد ٢٥.</li>
+      <li><b>معاملات التوليفات <span class="num">1.4</span> · <span class="num">1.2/1.6</span> · <span class="num">1.2/1.0/1.6</span> · <span class="num">0.9/1.6</span>:</b> المجموعة الشائعة لتوليفات الأحمال في تصميم الخرسانة (طريقة مقاومة التصميم LRFD) — ASCE 7 §2.3 و ACI 318 §5.3.1. <b>مش منقولة برقم صفحة</b>، وأي كود محلي (زي الكود المصري) ليه معاملاته الخاصة اللي لازم تتأكد منها.</li>
+      <li><b>الحمل الحي <span class="num">2.0 kN/m²</span> للسكني:</b> قيمة شائعة للاستخدام السكني؛ القيم الرسمية حسب الكود المحلي ونوع الاستخدام.</li>
+      <li><b>حمل التشطيب <span class="num">1.5 kN/m²</span> والحوائط <span class="num">1.2 kN/m²</span>:</b> قيم تقديرية شائعة للحصر المبدئي (بلاط + مونة + عزل ≈ ١٫٥، وحوائط موزّعة ≈ ١–١٫٥).</li>
+    </ul>
+    <div class="note warn">بصراحة: معاملات التوليفات نفسها معاملات كود معروفة، لكن حمل التشطيب والحوائط وقيمة الرياح وقيمة الحمل الحي كلها <b>تقديرية</b> للحصر المبدئي، <b>مش منقولة من جدول كود برقم بند</b>. الصفحة دي مش تصميم إنشائي معتمد: مفيش حساب ترخيم ولا قص ولا تفاصيل تسليح ولا معاملات أمان محلية ولا تحليل إنشائي.</div>
+  </div>
+
+  <h2>٥. حدود الاستخدام — إمتى النتيجة مش دقيقة</h2>
+  <div class="card">
+    <ul>
+      <li><b>حمل مساحي بس.</b> البلاطة اللي فيها أحمال مركزة أو خطية (حوائط قايمة على البلاطة) محتاجة حساب توزيع مختلف.</li>
+      <li><b>الحوائط موزّعة على المساحة.</b> الطريقة الأدق: وزن الحائط على الكمرة اللي شايلتها مباشرة.</li>
+      <li><b>الرياح قيمة مساحية بسيطة.</b> مفيش حساب ضغط سرعة الرياح ولا معاملات تضاريس ولا مناطق.</li>
+      <li><b>مفيش تحليل إنشائي.</b> الناتج حمل تصميمي على المتر، مش عزوم ولا ترخيم ولا تسليح.</li>
+      <li><b>مفيش توليفات الخدمة أو الزلزال أو الحرارة</b> — التوليفات الخمسة هي LRFD الأساسية بس.</li>
+      <li><b>مش بديل عن كود محلي ولا عن مهندس إنشائي معتمد.</b></li>
+    </ul>
+  </div>
+
+  <h2>٦. حدود الإدخال</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>المدخل</th><th>المدى</th><th>لو خرجت عن المدى</th></tr></thead>
+      <tbody>
+        <tr><td>سُمك البلاطة</td><td><span class="num">80 – 400 mm</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>حمل التشطيب</td><td><span class="num">0 – 4 kN/m²</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>حمل الحوائط</td><td><span class="num">0 – 4 kN/m²</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>الحمل الحي</td><td><span class="num">0.5 – 10 kN/m²</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>الرياح</td><td><span class="num">0 – 2 kN/m²</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>عرض التأثير</td><td><span class="num">0.3 – 6 m</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>خانة فاضية أو نص</td><td>—</td><td>بترجع للحد الأدنى بدل NaN</td></tr>
+      </tbody>
+    </table>
+    <p>القيم بتتقص على الحدود دي في الخانة والشريط مع بعض، ومفيش حالة بتطلّع NaN أو بتعلّق الحساب. لو التوليفة ٥ طلعت سالبة، الحاسبة بتحذّر من خطر الرفع بدل ما تطلّع رقم عادي.</p>
+  </div>
+
+  <div class="foot">Eng Amer Karim — حاسبة تجميع الأحمال وتوليفاتها · <a href="index.html">الحاسبة</a></div>
+</div>
+</body>
+</html>
